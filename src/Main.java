@@ -1,3 +1,5 @@
+import java.util.Stack;
+
 public class Main {
 
     static void main(String[] args) {
@@ -25,7 +27,10 @@ public class Main {
 
         System.out.println(hiSense.toString());
 
+        Student s1 = new Student();
+        Student s2 = new Student();
 
+        s1 = s2;
 
     }
 }
